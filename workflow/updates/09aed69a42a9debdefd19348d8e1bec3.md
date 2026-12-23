@@ -1,0 +1,21 @@
+# AI-EDITABLE: 桌面台灯改版时同步维护飞书详细设计稿
+
+<!-- archive-record-v1:eyJjYXRlZ29yeSI6ICJ3b3JrZmxvdyIsICJ0aXRsZSI6ICLmoYzpnaLlj7Dnga/mlLnniYjml7blkIzmraXnu7TmiqTpo57kuabor6bnu4borr7orqHnqL8iLCAic291cmNlIjogIjIwMjYtMTItMjTvvIzmoYzpnaLlj7Dnga/orr7orqHotYTmlpnmlbTnkIbkuI7lkI7nu63niYjmnKznu7TmiqTjgIIiLCAiZXZpZGVuY2UiOiAi55So5oi35piO56Gu6KaB5rGC5oqK6K+m57uG6K6+6K6h5pW055CG5Yiw6aOe5Lmm77yM5YyF5ZCr54iG54K45Zu+5ZKMIFBDQu+8jOW5tuWcqOS7peWQjuWNh+e6p+aUueWKqOaXtuWQjOatpeabtOaWsOOAgiIsICJkZXRhaWwiOiAi5ZCO57ut5Y+C5LiO5qGM6Z2i5Y+w54Gv6aG555uu55qE6K6+6K6h6L+t5Luj5pe277yM6ZqP5pS55Yqo57u05oqk5ZCM5LiA5Lu96aOe5Lmm6K+m57uG6K6+6K6h56i/77yM5qC45a+55Y+X5b2x5ZON55qE54iG54K45Zu+44CBUENC44CB5o6l57q/5ZKM55u45YWz6ZmE5Lu244CC6K+l6KaB5rGC5LuF6YCC55So5LqO5pys5Y+w54Gv6aG555uu77yM5LiN6KGo56S65ZCv55So5ZCO5Y+w55uR5o6n44CCIiwgInN0YXR1cyI6ICJjb25maXJtZWQiLCAiaWQiOiAiMDlhZWQ2OWE0MmE5ZGViZGVmZDE5MzQ4ZDhlMWJlYzMiLCAiY3JlYXRlZF9hdCI6ICIyMDI2LTEyLTIzVDE2OjUwOjM2KzAwOjAwIn0= -->
+
+- record_id: 09aed69a42a9debdefd19348d8e1bec3
+- status: confirmed
+- category: workflow
+- created_at: 2026-12-23T16:50:36+00:00
+- supersedes: none
+
+## 来源
+
+2026-12-24，桌面台灯设计资料整理与后续版本维护。
+
+## 依据
+
+用户明确要求把详细设计整理到飞书，包含爆炸图和 PCB，并在以后升级改动时同步更新。
+
+## 内容
+
+后续参与桌面台灯项目的设计迭代时，随改动维护同一份飞书详细设计稿，核对受影响的爆炸图、PCB、接线和相关附件。该要求仅适用于本台灯项目，不表示启用后台监控。
