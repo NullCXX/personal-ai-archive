@@ -1,0 +1,21 @@
+# AI-EDITABLE: 飞书会议方案优先使用原始文字记录
+
+<!-- archive-record-v1:eyJjYXRlZ29yeSI6ICJ3b3JrZmxvdyIsICJ0aXRsZSI6ICLpo57kuabkvJrorq7mlrnmoYjkvJjlhYjkvb/nlKjljp/lp4vmloflrZforrDlvZUiLCAiZGV0YWlsIjogIuWcqOaVtOeQhumjnuS5puS8muiurue6quimgeWSjOi/kOiQpeaWueahiOaXtu+8jOS8mOWFiOivu+WPluS8muiurumhtemdoueahOWOn+Wni+aWh+Wtl+iusOW9leW5tuS7peS8muiuruWOn+ivneS9nOS4uuS4u+imgeS+neaNruOAguaZuuiDvee6quimgeWPr+S9nOS4uui+heWKqee0ouW8le+8jOS9huS4jeW6lOabv+S7o+WOn+Wni+iusOW9le+8jOWwpOWFtuWcqOmcgOimgeS7mOi0ueino+mUgeaXtuOAgiIsICJzb3VyY2UiOiAiMjAyNi0xMi0yOO+8jE9SQ0EgTGFiIMOXIFhib3RpY3Mg6L+Q6JCl5pa55qGI5pW055CGIiwgImV2aWRlbmNlIjogIueUqOaIt+aYjuehruihqOekuuaZuuiDvee6quimgemcgOimgeS7mOi0ue+8jOW5tuimgeaxgumHjeeCueivu+WPluS8muiurue6quimgeWOn+Wni+aWh+Wtl+iusOW9leOAgumaj+WQjuS7peS4pOS7veS8muiurueahOaWh+Wtl+iusOW9leaPkOWPluivvueoi+OAgeaMh+agh+OAgemihOeul+WSjOi/kOiQpeWPo+W+hOOAgiIsICJzdGF0dXMiOiAiY29uZmlybWVkIiwgImlkIjogIjI0ZTQwYWVjZmI1ZWVkNTZiNGRjODJiZTIwNjYwYmJkIiwgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMi0yOFQwODozMDo1MCswMDowMCJ9 -->
+
+- record_id: 24e40aecfb5eed56b4dc82be20660bbd
+- status: confirmed
+- category: workflow
+- created_at: 2026-12-28T08:30:50+00:00
+- supersedes: none
+
+## 来源
+
+2026-12-28，ORCA Lab × Xbotics 运营方案整理
+
+## 依据
+
+用户明确表示智能纪要需要付费，并要求重点读取会议纪要原始文字记录。随后以两份会议的文字记录提取课程、指标、预算和运营口径。
+
+## 内容
+
+在整理飞书会议纪要和运营方案时，优先读取会议页面的原始文字记录并以会议原话作为主要依据。智能纪要可作为辅助索引，但不应替代原始记录，尤其在需要付费解锁时。
